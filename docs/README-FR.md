@@ -47,8 +47,8 @@ Xsilent peut être installé gratuitement, sans compte, sans publicité et sans 
 
 ### Version gratuite
 
-- 30 importations gratuites dans le coffre-fort principal
-- 30 importations gratuites indépendantes dans le coffre-fort leurre
+- Les nouvelles installations bénéficient de 15 fichiers au total dans la version gratuite.
+- Les installations existantes éligibles conservent leur ancienne limite de 30 fichiers selon les règles de migration.
 - Jusqu’à 10 fichiers par opération d’importation
 - Faux code PIN et coffre-fort leurre inclus
 - Sauvegarde chiffrée et restauration
@@ -66,8 +66,7 @@ La suppression d’un fichier ne rétablit pas une importation gratuite déjà u
 
 ### Lifetime — achat unique
 
-- Nombre total d’importations illimité
-- Jusqu’à 20 fichiers par opération d’importation
+- Lifetime supprime la limite totale de la version gratuite. Chaque opération reste limitée à 10 fichiers.
 - Déverrouillage par empreinte digitale dissimulé
 - Clean Share : flouter les visages et supprimer les métadonnées avant le partage
 - Toutes les fonctionnalités de la version gratuite
