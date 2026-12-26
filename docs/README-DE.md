@@ -47,8 +47,8 @@ Xsilent kann kostenlos installiert und ohne Konto, Werbung oder Abonnement verwe
 
 ### Kostenlos
 
-- 30 kostenlose Dateiimporte im Haupttresor
-- 30 unabhängige kostenlose Dateiimporte im Täuschungstresor
+- Kostenlos: bis zu 15 Dateien insgesamt bei Neuinstallationen.
+- Berechtigte bestehende Installationen behalten nach den Migrationsregeln ihr bisheriges Limit von 30 Dateien.
 - Bis zu 10 Dateien pro Importvorgang
 - Fake-PIN und separater Täuschungstresor inklusive
 - Verschlüsseltes Backup und Wiederherstellung
@@ -66,8 +66,7 @@ Das Löschen einer Datei stellt keinen verbrauchten kostenlosen Import wieder he
 
 ### Lifetime — einmaliger Kauf
 
-- Unbegrenzte Gesamtzahl an Importen
-- Bis zu 20 Dateien pro Importvorgang
+- Lifetime hebt das Gesamtlimit der kostenlosen Version auf. Pro Importvorgang sind weiterhin bis zu 10 Dateien möglich.
 - Versteckte Fingerabdruck-Entsperrung
 - Clean Share: Gesichter unkenntlich machen und Metadaten vor dem Teilen entfernen
 - Alle Funktionen der kostenlosen Version
