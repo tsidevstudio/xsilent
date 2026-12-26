@@ -13,6 +13,8 @@ This page covers common public support steps for Xsilent, without exposing inter
 
 Support: support@tsidevstudio.com
 
+An optional offline Recovery Code can reset the Master PIN in Free and Lifetime if set up beforehand. Eligible Lifetime users can also reset the Master PIN using fingerprint authentication if configured beforehand.
+
 ## Biometric access is unavailable
 
 Check that:
@@ -45,8 +47,7 @@ You can also share supported media directly from your Gallery to Xsilent using A
 
 The maximum number of files per import batch depends on your plan:
 
-- **Free:** up to 10 files per batch.
-- **Lifetime:** up to 20 files per batch.
+- **Free and Lifetime:** up to 10 files per import operation.
 
 The applicable limit is the same in the main vault and the decoy vault.
 
@@ -56,12 +57,12 @@ If you select more files than your plan allows on a device whose system picker d
 
 Try again with fewer files.
 
-## I have used my 30 free imports
+## I have used my Free import allowance
 
 Xsilent includes:
 
-- 30 free imports in the main vault.
-- 30 independent free imports in the decoy vault.
+- Free includes up to 15 files total for new installations.
+- Eligible existing installations retain their previous 30-file allowance under the app’s migration rules.
 
 There is no time limit.
 
@@ -145,7 +146,7 @@ Before retrying:
 
 A full recovery into an empty vault is not blocked by the Free import allowance.
 
-This allows users to recover their existing supported backup content, even if the backup contains more than 30 files.
+This allows users to recover their existing supported backup content, even if the backup contains more files than the applicable Free import allowance.
 
 Restored files count toward the free import allowance. When it is exhausted, additional new imports require Lifetime.
 
