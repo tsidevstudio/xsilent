@@ -47,8 +47,8 @@ Xsilent se puede instalar gratis y utilizar sin cuenta, anuncios ni suscripción
 
 ### Gratis
 
-- 30 importaciones gratuitas en la bóveda principal
-- 30 importaciones gratuitas independientes en la bóveda señuelo
+- Las instalaciones nuevas incluyen hasta 15 archivos en total en la versión gratuita.
+- Las instalaciones existentes que cumplan las reglas de migración conservan su límite anterior de 30 archivos.
 - Hasta 10 archivos por operación de importación
 - PIN señuelo y bóveda independiente incluidos
 - Copia de seguridad cifrada y restauración
@@ -66,8 +66,7 @@ Eliminar un archivo no recupera una importación gratuita utilizada.
 
 ### Lifetime — pago único
 
-- Importaciones totales ilimitadas
-- Hasta 20 archivos por operación de importación
+- Lifetime elimina el límite total de la versión gratuita. Se mantienen hasta 10 archivos por operación de importación.
 - Desbloqueo con huella dactilar oculta
 - Clean Share: difuminar rostros y eliminar metadatos antes de compartir
 - Todas las funciones de la versión gratuita
