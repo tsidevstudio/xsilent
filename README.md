@@ -10,6 +10,8 @@ Xsilent Vault: Hide Photos is designed around local control, with no required ac
 **Website:** https://tsidevstudio.com/apps/xsilent  
 **Google Play:** https://play.google.com/store/apps/details?id=com.xsilent.app
 
+Xsilent 2.5.0 (25) improves Master/Decoy isolation, security and privacy, TalkBack accessibility, large-text display, previews after backup restoration, and the reliability of Quick Lock, auto-lock and sharing. It adds Polish, Japanese and Korean.
+
 ## Recognition
 
 Xsilent has received external recognition from independent launch platforms.
@@ -43,14 +45,16 @@ Xsilent has received external recognition from independent launch platforms.
 - Screenshot and screen-recording protection where supported
 - Local-first operation
 
+An optional offline Recovery Code can reset the Master PIN in Free and Lifetime if set up beforehand. Eligible Lifetime users can also reset the Master PIN using fingerprint authentication if configured beforehand.
+
 ## Free vs Lifetime
 
 Xsilent is free to install, with no account, ads or subscription required.
 
 ### Free
 
-- 30 free imports in the main vault
-- 30 independent free imports in the decoy vault
+- Free includes up to 15 files total for new installations.
+- Eligible existing installations retain their previous 30-file allowance under the app’s migration rules.
 - Up to 10 files per import batch
 - Fake PIN and decoy vault included
 - Encrypted backup and restore
@@ -65,8 +69,8 @@ Deleting files does not restore consumed free imports.
 
 ### Lifetime — one-time purchase
 
-- Unlimited total imports
-- Up to 20 files per import batch
+- Removes the Free total-file import limit.
+- Up to 10 files per import batch
 - Hidden fingerprint unlock
 - Clean Share
 - Everything included in Free
@@ -92,7 +96,8 @@ Xsilent is designed to reduce unnecessary external dependence during normal priv
 - No ads
 - No required cloud storage
 - No broad photo-gallery access permission
-- Local-first operation
+- Offline vault operation, with no INTERNET permission
+- Local AES-GCM encryption for the Master vault
 - User-controlled encrypted backup
 
 ## Public documentation
@@ -116,6 +121,8 @@ Please use the private reporting guidance in:
 [SECURITY.md](SECURITY.md)
 
 ## Official links
+
+For the latest Xsilent features, Free and Lifetime limits, and availability, consult the official website and Google Play listing below. TSI Dev Studio’s GitHub and GitLab repositories provide supplementary documentation.
 
 - Website: https://tsidevstudio.com/apps/xsilent
 - Privacy Policy: https://tsidevstudio.com/privacy/xsilent
