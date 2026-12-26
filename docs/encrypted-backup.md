@@ -17,7 +17,7 @@ A backup should be treated as sensitive data even when encrypted.
 Encrypted backup is included in the free version of Xsilent.
 
 - No Lifetime purchase is required to create an encrypted backup.
-- You can back up your existing vault files even after using all 30 free imports.
+- You can back up your existing vault files even after using the full Free import allowance.
 - You choose where the encrypted backup is saved.
 - Lifetime users have access to the same backup and restore functionality.
 
@@ -27,7 +27,7 @@ Xsilent supports restoring encrypted backups.
 
 ### Full recovery into an empty vault
 
-If you are recovering your files into an empty vault, Xsilent allows you to restore your valid backup content even if it contains more than 30 files.
+If you are recovering your files into an empty vault, Xsilent allows you to restore your valid backup content even if it contains more files than the applicable Free import allowance.
 
 The free import limit does not prevent you from recovering your existing files.
 
@@ -47,7 +47,7 @@ The source backup is not deleted or modified by a partial restore.
 
 ## Your files remain accessible
 
-Using all 30 free imports does not lock your existing files.
+Using the full Free import allowance does not lock your existing files.
 
 You can continue to view, share, export, delete, back up and restore your files according to the applicable recovery rules.
 
