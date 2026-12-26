@@ -43,6 +43,8 @@ The main vault and the decoy vault provide separate user-facing storage experien
 
 This public documentation intentionally does not describe authentication internals or decision logic.
 
+An optional offline Recovery Code can reset the Master PIN in Free and Lifetime if set up beforehand. Eligible Lifetime users can also reset the Master PIN using fingerprint authentication if configured beforehand.
+
 ## Fake PIN and decoy vault
 
 Xsilent includes a **Fake PIN** feature that opens a separate decoy vault experience.
@@ -127,8 +129,8 @@ Xsilent can be installed and used for free, without a time-limited trial.
 
 ### Free
 
-- 30 free imports in the main vault.
-- 30 independent free imports in the decoy vault.
+- Free includes up to 15 files total for new installations.
+- Eligible existing installations retain their previous 30-file allowance under the app’s migration rules.
 - Up to 10 files per import batch.
 - Fake PIN and decoy vault.
 - Encrypted backup and restore.
@@ -145,8 +147,8 @@ Deleting files does not restore consumed free imports.
 
 Lifetime is a one-time purchase through Google Play that provides:
 
-- Unlimited total imports.
-- Up to 20 files per import batch.
+- Removes the Free total-file import limit.
+- Up to 10 files per import batch.
 - Hidden fingerprint unlock.
 - Clean Share.
 - Everything included in Free.
