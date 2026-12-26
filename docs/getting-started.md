@@ -23,7 +23,7 @@ After installation:
 5. Review the available privacy and locking options.
 6. Add private content using Android's system pickers or the supported Share option.
 
-Keep your access PIN secure. Follow the application's on-screen guidance regarding PIN recovery and access protection.
+An optional offline Recovery Code can reset the Master PIN in Free and Lifetime if set up beforehand. Eligible Lifetime users can also reset the Master PIN using fingerprint authentication if configured beforehand.
 
 ## Private content
 
@@ -75,8 +75,8 @@ The original files remain at their source location unless you remove them separa
 
 Xsilent includes:
 
-- 30 free imports in the main vault.
-- 30 independent free imports in the decoy vault.
+- Free includes up to 15 files total for new installations.
+- Eligible existing installations retain their previous 30-file allowance under the app’s migration rules.
 - Up to 10 files per import batch.
 - Fake PIN and decoy vault.
 - Encrypted backup and restore.
@@ -96,8 +96,8 @@ Deleting files does not restore previously consumed free imports.
 
 Lifetime provides:
 
-- Unlimited total imports.
-- Up to 20 files per import batch.
+- Removes the Free total-file import limit.
+- Up to 10 files per import batch.
 - Hidden fingerprint unlock.
 - Clean Share privacy tools.
 - Everything included in Free.
