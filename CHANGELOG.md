@@ -6,6 +6,18 @@ It intentionally does not document internal architecture, private implementation
 
 ## 2026
 
+### December
+
+#### Xsilent 2.5.0 (25)
+
+Xsilent 2.5.0 (25) improves Master/Decoy isolation, security and privacy, TalkBack accessibility, large-text display, previews after backup restoration, and the reliability of Quick Lock, auto-lock and sharing. It adds Polish, Japanese and Korean.
+
+An optional offline Recovery Code can reset the Master PIN in Free and Lifetime if set up beforehand. Eligible Lifetime users can also reset the Master PIN using fingerprint authentication if configured beforehand.
+
+- Free includes up to 15 files total for new installations.
+- Eligible existing installations retain their previous 30-file allowance under the app’s migration rules.
+- Lifetime removes the Free total-file import limit. Each import operation supports up to 10 files in both Free and Lifetime.
+
 ### November
 
 #### Xsilent 2.4.7 (23) — Privacy and Import Improvements
